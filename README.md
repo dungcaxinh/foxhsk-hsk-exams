@@ -1,2 +1,15 @@
-# foxhsk-hsk-exams
-Kho tài liệu luyện đề HSK 3.0, HSK 2.0 &amp; tiếng Trung chuẩn quốc tế — FoxHSK
+# Kho Đề Thi HSK 3.0, HSK 2.0 & Tiếng Trung — FoxHSK
+
+Kho lưu trữ tài liệu luyện đề được cập nhật tự động bởi **FoxHSK · Nền Tảng Học Tiếng Trung Hiện Đại** ([https://foxhsk.com](https://foxhsk.com)).
+
+- **Trang Web GitHub Pages:** [https://dungcaxinh.github.io/foxhsk-hsk-exams/](https://dungcaxinh.github.io/foxhsk-hsk-exams/)
+- **XML Sitemap:** [https://dungcaxinh.github.io/foxhsk-hsk-exams/sitemap.xml](https://dungcaxinh.github.io/foxhsk-hsk-exams/sitemap.xml)
+- **Tổng số đề đã đồng bộ:** 3
+
+## Danh Mục Đề Thi Mới Cập Nhật
+
+| # | Tầng | Mã đề | Markdown | GitHub Pages | FoxHSK Gốc |
+|---|---|---|---|---|---|
+| 1 | HSK 3 (Chuẩn 3.0) | `C3B4-L3-03` | [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-03 (Audio + Đáp Án)](./exams/de-thi-hsk-3-ma-de-c3b4l303.md) | [Xem HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l303.html) | [Blog](https://foxhsk.com/blog/de-thi-hsk-3-ma-de-c3b4l303) · [Thi thử](https://foxhsk.com/mock-test/hsk30-c3-b4-l3-03) |
+| 2 | HSK 3 (Chuẩn 3.0) | `C3B4-L3-02` | [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-02 (Audio + Đáp Án)](./exams/de-thi-hsk-3-ma-de-c3b4l302.md) | [Xem HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l302.html) | [Blog](https://foxhsk.com/blog/de-thi-hsk-3-ma-de-c3b4l302) · [Thi thử](https://foxhsk.com/mock-test/hsk30-c3-b4-l3-02) |
+| 3 | HSK 3 (Chuẩn 3.0) | `C3B4-L3-01` | [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-01 (Audio + Đáp Án)](./exams/de-thi-hsk-3-ma-de-c3b4l301.md) | [Xem HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l301.html) | [Blog](https://foxhsk.com/blog/de-thi-hsk-3-ma-de-c3b4l301) · [Thi thử](https://foxhsk.com/mock-test/hsk30-c3-b4-l3-01) |

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dungcaxinh.github.io/foxhsk-hsk-exams/sitemap.xml
