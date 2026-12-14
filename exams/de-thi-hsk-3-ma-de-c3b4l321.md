@@ -28,8 +28,8 @@ Trọn bộ 40 câu hỏi Đề thi mô phỏng HSK 3.0 Cấp 3 (Mã đề C3B4-
 
 ## Đề Thi Liên Quan Trong Kho
 
+- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-26 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l326.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l326.html)
+- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-25 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l325.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l325.html)
+- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-24 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l324.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l324.html)
 - [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-23 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l323.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l323.html)
 - [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-22 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l322.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l322.html)
-- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-20 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l320.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l320.html)
-- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3B4-L3-19 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3b4l319.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3b4l319.html)
-- [Đề thi HSK 1 mã H11005 PDF có đáp án & Audio (Mới nhất)](./de-thi-hsk-1-ma-de-h11005.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-1-ma-de-h11005.html)
