@@ -28,8 +28,8 @@ Trọn bộ đề thi mô phỏng HSK 3 theo khung HSK 3.0 mã đề H33005 trí
 
 ## Đề Thi Liên Quan Trong Kho
 
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33010 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33010.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33010.html)
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33007 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33007.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33007.html)
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33006 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33006.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33006.html)
 - [Đề Thi Mẫu Chuẩn Quốc Gia HSK 3.0 — HSK 3 (Mã Đề H33004) — PDF, Audio & Đáp Án Chi Tiết](./de-thi-hsk-3-ma-de-h33004.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33004.html)
 - [Đề Thi Mẫu Chuẩn Quốc Gia HSK 3.0 — HSK 3 (Mã Đề H33003) — PDF, Audio & Đáp Án Chi Tiết](./de-thi-hsk-3-ma-de-h33003.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33003.html)
-- [Đề Thi Mẫu Chuẩn Quốc Gia HSK 3.0 — HSK 3 (Mã Đề H33002) — PDF, Audio & Đáp Án Chi Tiết](./de-thi-hsk-3-ma-de-h33002.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33002.html)
-- [Đề Thi Mẫu Chuẩn Quốc Gia HSK 3.0 — HSK 3 (Mã Đề H33001) (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33001.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33001.html)
-- [Đề Thi Mô Phỏng HSK 3.0 Cấp 3 · Mã Đề C3-L3-10 (Audio + Đáp Án)](./de-thi-hsk-3-ma-de-c3l310.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-c3l310.html)
