@@ -1,0 +1,35 @@
+# Đề Thi Mô Phỏng HSK 3 Chuẩn HSK 3.0 — Mã Đề HSK30-L3-FOXI_01 (Full Audio + PDF)
+
+> Hồ sơ tài liệu ôn thi được lưu trữ trong kho học liệu mở của **FoxHSK · Nền Tảng Học Tiếng Trung Hiện Đại**.
+
+## Phân Tích Cấu Trúc & Kỹ Năng Trọng Tâm
+
+- **Mã bộ đề:** `HSK30-L3-FOXI_01`
+- **Cấp độ phân tầng:** HSK 3 (Chuẩn 3.0)
+- **Khối lượng đề:** 70 câu hỏi
+- **Thời lượng tiêu chuẩn:** 75 phút
+- **Phiên bản Web tĩnh (GitHub Pages):** https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-l3-foxi-01.html
+
+Luyện thi thử và tải trọn bộ PDF Đề thi, Đáp án, Audio MP3 2 lượt của Đề thi mô phỏng HSK 3 chuẩn HSK 3.0 (mã đề HSK30-L3-FOXI_01) do FoxHSK biên soạn bám sát cấu trúc 8 phần 70 câu HSK 3 3.0.
+
+## Chiến Lược Tự Đánh Giá Năng Lực
+
+1. **Nghe hiểu & định vị từ khóa:** Nghe trọn vẹn 1 lượt với tốc độ tiêu chuẩn để đo chính xác khả năng bắt ý chính và tránh các phương án gây nhiễu âm thanh.
+2. **Đọc hiểu theo nhịp thời gian:** Phân bổ thời gian hợp lý giữa các phần điền từ, đọc đoạn ngắn và đối chiếu ngữ cảnh, không dừng quá lâu ở một câu đơn lẻ.
+3. **Đối chiếu lời giải 4 bước Answer-First:** Sau khi tự chấm điểm tại [Phòng thi tương tác HSK30-L3-FOXI_01](https://foxhsk.com/mock-test/hsk30-l3-foxi-01), rà soát toàn bộ giải thích chi tiết và tải PDF/MP3 tại [FoxHSK Blog HSK30-L3-FOXI_01](https://foxhsk.com/blog/de-thi-hsk-3-ma-de-hsk30-l3-foxi-01).
+
+## Hệ Sinh Thái Tài Nguyên Liên Kết
+
+- **Bài đề thi gốc & Audio/PDF:** [https://foxhsk.com/blog/de-thi-hsk-3-ma-de-hsk30-l3-foxi-01](https://foxhsk.com/blog/de-thi-hsk-3-ma-de-hsk30-l3-foxi-01)
+- **Phòng thi bấm giờ trực tuyến:** [https://foxhsk.com/mock-test/hsk30-l3-foxi-01](https://foxhsk.com/mock-test/hsk30-l3-foxi-01)
+- **GitHub Gist:** [https://gist.github.com/dungcaxinh/acdfb0196b5e62cc764277add33159f8](https://gist.github.com/dungcaxinh/acdfb0196b5e62cc764277add33159f8)
+- **Google Doc công khai:** [https://docs.google.com/document/d/19-_DK1EKwXLtKDWXOMunAefHsaf0yjjGqbK0kpb9Xx4/view](https://docs.google.com/document/d/19-_DK1EKwXLtKDWXOMunAefHsaf0yjjGqbK0kpb9Xx4/view)
+- **Telegraph:** [https://telegra.ph/Đề-Thi-Mô-Phỏng-HSK-3-Chuẩn-HSK-30--Mã-Đề-HSK30-L3-FOXI-01-Full-Audio--PDF--Tài-Liệu-Luyện-Đề-FoxHSK-12-30](https://telegra.ph/Đề-Thi-Mô-Phỏng-HSK-3-Chuẩn-HSK-30--Mã-Đề-HSK30-L3-FOXI-01-Full-Audio--PDF--Tài-Liệu-Luyện-Đề-FoxHSK-12-30)
+
+## Đề Thi Liên Quan Trong Kho
+
+- [Đề thi HSK 3 mã HSK30-C3-01 PDF có đáp án & Audio (Mới nhất)](./de-thi-hsk-3-ma-de-hsk30-c3-01.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-c3-01.html)
+- [Đề Thi Mẫu Khẩu Ngữ HSK 3 Chuẩn Mới 3.0 — Bộ 2 (Mã Đề H73002) — PDF, Audio & Đáp Án Chi Tiết](./de-thi-hsk-3-ma-de-h73002.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h73002.html)
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33010 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33010.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33010.html)
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33007 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33007.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33007.html)
+- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33006 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33006.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33006.html)
