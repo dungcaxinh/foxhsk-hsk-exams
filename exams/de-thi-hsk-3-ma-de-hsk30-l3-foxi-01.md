@@ -28,8 +28,8 @@ Luyện thi thử và tải trọn bộ PDF Đề thi, Đáp án, Audio MP3 2 l�
 
 ## Đề Thi Liên Quan Trong Kho
 
+- [Đề Thi Mô Phỏng HSK 3 Chuẩn HSK 3.0 — Mã Đề HSK30-L3-FOXI_04 (Full Audio + PDF)](./de-thi-hsk-3-ma-de-hsk30-l3-foxi-04.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-l3-foxi-04.html)
+- [Đề Thi Mô Phỏng HSK 3 Chuẩn HSK 3.0 — Mã Đề HSK30-L3-FOXI_03 (Full Audio + PDF)](./de-thi-hsk-3-ma-de-hsk30-l3-foxi-03.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-l3-foxi-03.html)
+- [Đề Thi Mô Phỏng HSK 3 Chuẩn HSK 3.0 — Mã Đề HSK30-L3-FOXI_02 (Full Audio + PDF)](./de-thi-hsk-3-ma-de-hsk30-l3-foxi-02.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-l3-foxi-02.html)
 - [Đề thi HSK 3 mã HSK30-C3-01 PDF có đáp án & Audio (Mới nhất)](./de-thi-hsk-3-ma-de-hsk30-c3-01.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-hsk30-c3-01.html)
 - [Đề Thi Mẫu Khẩu Ngữ HSK 3 Chuẩn Mới 3.0 — Bộ 2 (Mã Đề H73002) — PDF, Audio & Đáp Án Chi Tiết](./de-thi-hsk-3-ma-de-h73002.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h73002.html)
-- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33010 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33010.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33010.html)
-- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33007 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33007.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33007.html)
-- [Đề Thi HSK 3 Chuẩn HSK 3.0 — Mã Đề H33006 (Full Audio MP3 + PDF + Đáp Án Chi Tiết)](./de-thi-hsk-3-ma-de-h33006.md) · [Xem bản Web HTML](https://dungcaxinh.github.io/foxhsk-hsk-exams/exams/de-thi-hsk-3-ma-de-h33006.html)
